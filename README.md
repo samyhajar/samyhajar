@@ -1,21 +1,42 @@
-<h1 align="center">Hi 👋, I'm Samy Hajar</h1>
-<h3 align="center">A Tech passionate and a Frontender at its Core</h3>
-<h4 align="center">Using my creativity to touch the Web</h4>
+# Samy Hajar
 
-- 🔭 I’m currently working on **An AI based Flutter app for Wine pairing and recipe**
+**Full-Stack Developer · React · Next.js · TypeScript · Supabase**  
+Vienna, Austria · open to freelance missions and remote work
 
-- 🌱 Proefficient in **Nextjs, Supabase, Tailwind, Shadcn**
+I design, build and run web applications end to end — from requirements and architecture, through databases and APIs, to fast, accessible interfaces and deployment. Lately I've been shipping production platforms used by hundreds of people and bringing LLM features into real products.
 
-- 💬 Ask me about **React, Javascript, Nextjs, Vuejs & TailwindCss**
+---
 
-- 📫 How to reach me **samy.hajar@gmail.com**
+### What I've shipped recently
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/samyhajar2" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="samyhajar2" height="30" width="40" /></a>
-<a href="https://fb.com/samy hajar" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="samy hajar" height="30" width="40" /></a>
-<a href="https://instagram.com/_samyhajar_" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="_samyhajar_" height="30" width="40" /></a>
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| **Die digitale Werkzeugkiste** | Production e-learning platform for arbeit plus Lower Austria — ~400 learners, role-based dashboards, quizzes, automated PDF certificates | Next.js 15 · TypeScript · Supabase · Tailwind v4 · Vercel |
+| **Custom CRM** | Organisations, contacts, events, email and invoicing for a social-enterprise network | Payload CMS · Next.js · TypeScript |
+| **OSFS Formation Portal** | International learning & resource platform (up to 80 users) with automatic WordPress sync | Next.js · Supabase · WordPress REST API · Cron |
+| **Patient portal** | Secure, mobile-friendly document exchange for a surgical practice — 653 patients | Django · Python · Tailwind CSS |
+| **Tax-office document PWA** | Collects and bundles client receipts — monthly process cut from days to minutes | Next.js · Supabase · Docker |
+| **Payload AI Assistant** | LLM chat assistant inside Payload CMS: finds records, prepares changes, builds KPI reports | Payload CMS · Next.js · LLMs |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+Most client work lives in private repositories — happy to walk through any of it on a call.
+
+---
+
+### Tech I use day to day
+
+- **Frontend** — React, Next.js, Vue.js, TypeScript, Tailwind CSS
+- **Backend & data** — Node.js, PostgreSQL, Supabase, Payload CMS, Django, WordPress (headless)
+- **Tooling** — Docker, Vercel, GitHub Actions, Playwright, Jest
+- **Also** — Flutter, LLM integration, Figma
+
+![Tech stack](https://skillicons.dev/icons?i=react,nextjs,ts,vue,tailwind,nodejs,postgres,supabase,docker,vercel,python,django,flutter,figma)
+
+---
+
+### Elsewhere
+
+- 🌐 Portfolio — [my-portfolio-rust-eight-12.vercel.app](https://my-portfolio-rust-eight-12.vercel.app/)
+- 💼 LinkedIn — [linkedin.com/in/samy-hajar-116137182](https://www.linkedin.com/in/samy-hajar-116137182/)
+- ✉️ Email — samy.hajar@gmail.com
+
+Languages: French & Arabic (native) · English & German (fluent)
